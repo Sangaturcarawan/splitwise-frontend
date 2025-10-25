@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# VSCode / IDE
+.vscode/
+.idea/
+
+# OS junk
+.DS_Store
+
+# Env & secrets (DO NOT COMMIT)
+.env*
+!.env.example
+
+# Docker
+*.log
+*~
+.env*
+\!.env.example
+.env*
+!.env.example
+app.db
+*.sqlite
+*.sqlite3

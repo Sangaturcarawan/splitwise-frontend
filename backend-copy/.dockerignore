@@ -1,0 +1,16 @@
+.git
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite
+*.sqlite3
+app.db
+db_data/
+.env
+.env.*
+venv/
+.venv/
+node_modules/
+dist/
+build/
